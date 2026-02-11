@@ -1,0 +1,12 @@
+[package]
+name = "ratatui-dungeon-crawler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+color-eyre = "0.6.5"
+crossterm = "0.29.0"
+enum_cycling = "0.2.1"
+enum_cycling_derive = "0.2.1"
+ratatui = "0.29.0"
+
