@@ -12,11 +12,8 @@ for i in "$@"; do
 		;;
 	esac
 done
-rm -rf bin
 mkdir -p bin/{debug,release}
-if [[ -n $clean ]]
-	then cargo clean
-fi
+[[ -n $clean ]] && cargo clean
 cargo check
 cargo +nightly fmt
 cargo clippy
